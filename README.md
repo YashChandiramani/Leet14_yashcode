@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0263-ugly-number](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0263-ugly-number) |
 | [0268-missing-number](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0268-missing-number) |
 | [0326-power-of-three](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0342-power-of-four) |
 | [0365-water-and-jug-problem](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0365-water-and-jug-problem) |
 | [0415-add-strings](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0415-add-strings) |
 | [0445-add-two-numbers-ii](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0445-add-two-numbers-ii) |
@@ -622,6 +623,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0287-find-the-duplicate-number) |
 | [0338-counting-bits](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0338-counting-bits) |
+| [0342-power-of-four](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0342-power-of-four) |
 | [0832-flipping-an-image](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0832-flipping-an-image) |
 | [1386-cinema-seat-allocation](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/1386-cinema-seat-allocation) |
 | [1486-xor-operation-in-an-array](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/1486-xor-operation-in-an-array) |
@@ -681,6 +683,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0206-reverse-linked-list](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0206-reverse-linked-list) |
 | [0326-power-of-three](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0326-power-of-three) |
+| [0342-power-of-four](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0342-power-of-four) |
 | [0486-predict-the-winner](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0486-predict-the-winner) |
 | [0509-fibonacci-number](https://github.com/YashChandiramani/Leet14_yashcode/tree/master/0509-fibonacci-number) |
 ## Game Theory
